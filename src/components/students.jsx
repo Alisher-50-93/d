@@ -7,7 +7,7 @@ const Students = () => {
 
   useEffect(() => {
     axios
-      .get('https://dummyjson.com/users/limit=5')
+      .get('https://dummyjson.com/users?limit=5')
       .then(res => setStudent(res.data.users))
       .catch(err => console.error(err));
   }, []);
